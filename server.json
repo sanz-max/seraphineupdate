@@ -1,5 +1,5 @@
 {
-  "domain": "https://ramjinih.zyrostore.id",
+  "domain": "http://ramjinih.zyrostore.id",
   "port": 2510,
-  "dramaUpstream": "http://ramjilegalmentap.zyrostore.id:3761"
+  "dramaUpstream": "http://ramjinih.zyrostore.id:2510"
 }
